@@ -1,1 +1,1 @@
-{"user": "...", "pass": "..."}
+{"user": "9993d00e-cf17-45f0-861f-335be421d90a.eb7afed2", "pass": "a5a6792f7fc0fb7e2e1a9d5045926286"}
